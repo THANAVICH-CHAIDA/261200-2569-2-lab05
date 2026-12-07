@@ -11,7 +11,7 @@ public class Lab05 {
         merlin.equip(boots);
         System.out.println("---");
 
-        // 2. สู้
+        // 2. ต่อสู้
         arthur.guard();
         merlin.castSpell(arthur); // Arthur ตั้งการ์ดอยู่ ดาเมจจะลดครึ่งนึง
         System.out.println("---");
