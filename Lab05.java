@@ -3,8 +3,8 @@ public class Lab05 {
         Warrior arthur = new Warrior("Arthur");
         Wizard merlin = new Wizard("Merlin");
 
-        Accessory ring = new PowerRing("แหวนพลัง", 15, 5);
-        Accessory boots = new SwiftBoots("รองเท้าวิ่งไว", 3.5);
+        PowerRing ring = new PowerRing("แหวนพลัง", 15, 5);
+        SwiftBoots boots = new SwiftBoots("รองเท้าวิ่งไว", 3.5);
 
         // 1. ใส่ของ
         arthur.equip(ring);
